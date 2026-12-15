@@ -31,8 +31,8 @@ Two Python classes that model items in a bookstore: a `Book` that can be read on
 ## Setup
 
 ```bash
-git clone <your-forked-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/kuriajosh777/Lab-Object-Oriented-Programming--Bookstore.git
+cd Lab-Object-Oriented-Programming--Bookstore
 pipenv install
 pipenv shell
 ```
